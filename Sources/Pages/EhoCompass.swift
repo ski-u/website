@@ -2,13 +2,13 @@ import Foundation
 import Ignite
 
 struct EhoCompass: StaticPage {
-    var title = "「2026年の恵方コンパス」について"
+    var title = "「2027年の恵方コンパス」について"
     var path = "eho-compass"
 
     var body: some HTML {
         VStack(alignment: .leading, spacing: 40) {
             VStack(alignment: .leading, spacing: 16) {
-                Text("「2026年の恵方コンパス」について")
+                Text("「2027年の恵方コンパス」について")
                     .font(.title3)
                 
                 Link(
